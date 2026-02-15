@@ -1,0 +1,56 @@
+/* Light Mode */
+.light{
+background:white;
+color:black;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* Dark Mode */
+.dark{
+background:#121212;
+color:white;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* Container */
+.container{
+width:300px;
+text-align:center;
+padding:20px;
+border-radius:10px;
+}
+
+/* Inputs */
+input{
+width:100%;
+padding:10px;
+margin:5px;
+border-radius:5px;
+border:1px solid gray;
+}
+
+/* Buttons */
+button{
+width:100%;
+padding:10px;
+margin:5px;
+border:none;
+border-radius:5px;
+background:#2193b0;
+color:white;
+cursor:pointer;
+}
+
+/* Dark mode button color */
+.dark button{
+background:#333;
+color:white;
+}
